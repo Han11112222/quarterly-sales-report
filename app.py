@@ -34,7 +34,7 @@ st.set_page_config(page_title="도시가스 판매량 분석 보고서", layout=
 # ─────────────────────────────────────────────────────────
 # 접속 비밀번호 (첫 화면 로그인)
 # ─────────────────────────────────────────────────────────
-APP_PASSWORD = "1234"
+APP_PASSWORD = "cbm1234"
 
 if not st.session_state.get("authenticated", False):
     st.title("🔒 도시가스 판매량 분석 보고서")
